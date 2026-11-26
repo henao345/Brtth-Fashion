@@ -1,6 +1,6 @@
 export const CONFIG = {
   name: 'BRITH FASHION',
-  logo: 'public/logo.jpeg', // coloca tu logo en public/logo.png
+  logo: '${import.meta.env.BASE_URL}public/logo.jpeg', // coloca tu logo en public/logo.png
   whatsapp: '573213318647', // 57 + número, sin signos ni espacios
   instagram: 'https://instagram.com/brithfashion',
   facebook: 'https://facebook.com/brithfashion',
